@@ -1,0 +1,11 @@
+# Reglas Anti-CORS y Streaming HTTP 206 Byte-Range para Video Scroll Scrubbing
+<IfModule mod_headers.c>
+  <FilesMatch "\.(mp4|webm)$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, HEAD, OPTIONS"
+    Header set Access-Control-Allow-Headers "Range, Origin, Accept"
+    Header set Access-Control-Expose-Headers "Content-Length, Content-Range, Accept-Ranges"
+    Header set Accept-Ranges "bytes"
+    Header set Cross-Origin-Resource-Policy "cross-origin"
+  </FilesMatch>
+</IfModule>

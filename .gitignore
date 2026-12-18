@@ -1,0 +1,18 @@
+# Respaldos y archivos pesados (añadir respaldo manualmente si se usa Git LFS)
+*.wpress
+backup-wp/*.wpress
+media-raw/
+
+# WordPress Core & Entorno
+wp-config.php
+wp-content/uploads/
+wp-content/ai1wm-backups/
+wp-content/cache/
+wp-content/upgrade/
+.env
+
+# Sistema y Dependencias
+.DS_Store
+Thumbs.db
+node_modules/
+/vendor/
