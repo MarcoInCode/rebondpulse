@@ -13,12 +13,12 @@ function rp_hello_child_enqueue_styles() {
         'hello-elementor-child-style',
         get_stylesheet_directory_uri() . '/style.css',
         array( 'hello-elementor-theme-style' ),
-        '1.0.0'
+        '1.0.3'
     );
 }
 add_action( 'wp_enqueue_scripts', 'rp_hello_child_enqueue_styles', 20 );
 
-// 2. Sincronización automática de ACF JSON (acf-destino.json y acf-paquetes.json)
+// 2. ACF Free: JSON local de destino y paquetes (sin campos Pro).
 add_filter( 'acf/settings/save_json', function( $path ) {
     return get_stylesheet_directory() . '/acf-json';
 } );
@@ -29,5 +29,10 @@ add_filter( 'acf/settings/load_json', function( $paths ) {
     return $paths;
 } );
 
-// 3. Cargar módulo endurecido de GSAP Cursor + Video Scroll Scrubbing + Anti-CORS
+// 3. CPT destino / paquetes y taxonomías, compatibles con Polylang.
+require_once get_stylesheet_directory() . '/inc/content-types.php';
+require_once get_stylesheet_directory() . '/inc/destino-landing.php';
+
+// 4. GSAP Cursor + Video Scroll Scrubbing + Anti-CORS.
 require_once get_stylesheet_directory() . '/inc/cinema-video-secure-cors.php';
+require_once get_stylesheet_directory() . '/inc/inicio-hero.php';

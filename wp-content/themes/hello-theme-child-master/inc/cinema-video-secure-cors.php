@@ -54,6 +54,10 @@ class Rebond_Pulse_Cinema_Scroll {
         }
     }
 
+    public static function enqueue() {
+        self::enqueue_now();
+    }
+
     private static function enqueue_now() {
         self::$assets_needed = true;
         wp_enqueue_style( 'rp-cinema-cursor-css' );

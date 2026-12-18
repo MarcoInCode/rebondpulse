@@ -36,10 +36,12 @@ Salida: `wp-content/themes/hello-theme-child-master/assets/video/hero-scroll-scr
 
 Sube ese MP4 a la mediateca y asígnalo a `video_hero`, o pásalo en `src`. GSAP y ScrollTrigger 3.12.5 van en local en `assets/vendor/gsap/` para no depender de un CDN.
 
-## ACF
+## ACF Free
 
-Copia `acf-destino.json` y `acf-paquetes.json` a `wp-content/themes/hello-theme-child-master/acf-json/`. ACF Pro los sincroniza al cargar el tema (`acf/settings/load_json` en `functions.php`).
+El tema registra los tipos `destino` y `paquetes`, las taxonomías `zona` y `tipo_paquete`, y carga los grupos en `acf-json/` con ACF Free 6.8. El campo de vídeo se llama `video_hero` en los dos tipos. El itinerario del paquete es un campo WYSIWYG: ACF Free no tiene Repeater.
+
+El HTML de Elementor (home, destinos Sevilla, Barcelona, Benidorm, Cádiz y Mojácar) no se modifica. El shortcode `[cinema_video]` se inserta aparte, en una sección de ancho completo.
 
 ## Backup
 
-El export de All-in-One WP Migration (`*.wpress`) va en `backup-wp/` y queda fuera de Git.
+`backup-wp/rebondpulse-com-20261218-acf-free.wpress` es el export original más el tema hijo, ACF Free, el vídeo optimizado y las cabeceras de byte-range para MP4/WebM. El `.wpress` original se conserva. Ninguno de los dos entra en Git.

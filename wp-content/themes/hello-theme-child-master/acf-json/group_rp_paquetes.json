@@ -1,0 +1,151 @@
+{
+    "key": "group_rp_paquetes",
+    "title": "Paquete",
+    "fields": [
+        {
+            "key": "field_rp_paquete_video_hero",
+            "label": "Vídeo hero",
+            "name": "video_hero",
+            "aria-label": "",
+            "type": "file",
+            "instructions": "MP4 o WebM para [cinema_video].",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "return_format": "array",
+            "library": "all",
+            "min_size": "",
+            "max_size": "",
+            "mime_types": "mp4,webm"
+        },
+        {
+            "key": "field_rp_paquete_destino",
+            "label": "Destino",
+            "name": "destino_relacionado",
+            "aria-label": "",
+            "type": "post_object",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "post_type": ["destino"],
+            "taxonomy": "",
+            "return_format": "id",
+            "multiple": 0,
+            "allow_null": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_rp_paquete_duracion",
+            "label": "Duración",
+            "name": "duracion",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "25", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": "4 días"
+        },
+        {
+            "key": "field_rp_paquete_precio",
+            "label": "Precio desde",
+            "name": "precio_desde",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "25", "class": "", "id": "" },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_rp_paquete_resumen",
+            "label": "Resumen",
+            "name": "resumen",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "rows": 3,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_rp_paquete_itinerario",
+            "label": "Itinerario",
+            "name": "itinerario",
+            "aria-label": "",
+            "type": "wysiwyg",
+            "instructions": "Día a día en un solo campo. ACF Free no incluye Repeater.",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0
+        },
+        {
+            "key": "field_rp_paquete_incluye",
+            "label": "Incluye",
+            "name": "incluye",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "rows": 4,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_rp_paquete_alojamiento",
+            "label": "Alojamiento",
+            "name": "alojamiento",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "rows": 4,
+            "new_lines": "wpautop"
+        },
+        {
+            "key": "field_rp_paquete_padel",
+            "label": "Programa de pádel",
+            "name": "programa_padel",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "rows": 4,
+            "new_lines": "wpautop"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "paquetes"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Campos ACF Free del paquete, enlazado a un destino.",
+    "show_in_rest": 0,
+    "modified": 1766073600
+}

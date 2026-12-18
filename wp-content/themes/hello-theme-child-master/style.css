@@ -4,6 +4,79 @@ Theme URI: https://elementor.com/hello-theme/
 Description: Tema hijo oficial de Hello Elementor para Rebond Pulse con GSAP Scroll Video, Cursor Personalizado y Hardening CORS/Seguridad.
 Author: Rebond Pulse
 Template: hello-elementor
-Version: 1.0.0
+Version: 1.0.3
 Text Domain: hello-elementor-child
 */
+
+body.single-destino {
+  background: #051417;
+}
+
+body.single-destino .site-header,
+body.single-destino .site-footer {
+  display: none;
+}
+
+body.page-id-264 .elementor-264,
+body.page-id-264 #content,
+body.page-id-264 .site-main,
+body.page-id-264 .page-content {
+  overflow: visible;
+}
+
+.rp-home-hero.cinema-video {
+  position: relative;
+  min-height: 100vh;
+  height: 100vh;
+  background-image: none !important;
+}
+
+.rp-home-hero__media,
+.rp-home-hero__media video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.rp-home-hero__media {
+  z-index: 0;
+}
+
+.rp-home-hero__media video {
+  object-fit: cover;
+}
+
+.rp-home-hero .cinema-video__vignette {
+  z-index: 1;
+  background:
+    linear-gradient(to top, rgba(0, 18, 24, 0.78) 0%, rgba(0, 50, 60, 0.22) 34%, transparent 58%),
+    linear-gradient(to bottom, rgba(0, 28, 36, 0.42) 0%, transparent 24%),
+    rgba(0, 50, 60, 0.38);
+}
+
+.rp-home-hero .elementor-widget-image img {
+  filter: drop-shadow(0 10px 28px rgba(0, 0, 0, 0.55));
+}
+
+.rp-home-hero .cinema-chapter__title,
+.rp-home-hero .cinema-chapter__tag {
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.65);
+}
+
+.rp-home-hero > .elementor-element,
+.rp-home-hero > img,
+.rp-home-hero > hr,
+.rp-home-hero > .e-con {
+  position: relative;
+  z-index: 3;
+}
+
+body.single-destino #content.site-main,
+body.single-destino .page-content,
+body.single-destino .site-main > .page-header {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}

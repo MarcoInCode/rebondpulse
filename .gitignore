@@ -2,6 +2,7 @@
 *.wpress
 backup-wp/*.wpress
 media-raw/
+local-wp/
 
 # WordPress Core & Entorno
 wp-config.php

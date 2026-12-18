@@ -1,0 +1,119 @@
+{
+    "key": "group_rp_destino",
+    "title": "Destino",
+    "fields": [
+        {
+            "key": "field_rp_destino_video_hero",
+            "label": "Vídeo hero",
+            "name": "video_hero",
+            "aria-label": "",
+            "type": "file",
+            "instructions": "MP4 o WebM. El shortcode [cinema_video] lo usa si no recibe src.",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "return_format": "array",
+            "library": "all",
+            "min_size": "",
+            "max_size": "",
+            "mime_types": "mp4,webm"
+        },
+        {
+            "key": "field_rp_destino_titulo",
+            "label": "Titular del hero",
+            "name": "titulo",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Titular principal, el mismo puesto que en Cádiz2.",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": ""
+        },
+        {
+            "key": "field_rp_destino_subtitulo",
+            "label": "Subtítulo del hero",
+            "name": "subtitulo",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "rows": 3,
+            "new_lines": ""
+        },
+        {
+            "key": "field_rp_destino_alojamiento",
+            "label": "Alojamiento",
+            "name": "alojamiento",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": ""
+        },
+        {
+            "key": "field_rp_destino_ciudad",
+            "label": "Ciudad",
+            "name": "ciudad",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "Cádiz"
+        },
+        {
+            "key": "field_rp_destino_claim",
+            "label": "Claim",
+            "name": "claim",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_rp_destino_resumen",
+            "label": "Resumen",
+            "name": "resumen",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "rows": 4,
+            "new_lines": "wpautop"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "destino"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Campos ACF Free del destino. El diseño público sigue en Elementor.",
+    "show_in_rest": 0,
+    "modified": 1766073600
+}

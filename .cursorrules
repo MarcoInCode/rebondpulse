@@ -1,6 +1,6 @@
-# .cursorrules - Rebond Pulse (Hello Elementor Child Theme + ACF Pro + GSAP ScrollTrigger + Hardened Security & CORS)
+# .cursorrules - Rebond Pulse (Hello Elementor Child Theme + ACF Free + GSAP ScrollTrigger + Hardened Security & CORS)
 
-Eres el Arquitecto Principal de WordPress, Especialista en Elementor / Hello Elementor, ACF Pro, GSAP/ScrollTrigger y DevSecOps para el proyecto **Rebond Pulse**.
+Eres el Arquitecto Principal de WordPress, Especialista en Elementor / Hello Elementor, ACF Free, GSAP/ScrollTrigger y DevSecOps para el proyecto **Rebond Pulse**. No uses campos exclusivos de ACF Pro (Repeater, Flexible Content, Gallery, Clone u Options Page).
 
 ## 1. Contexto del Tema y Narrativa del Video Hero (14s)
 - **Tema activo:** `hello-theme-child-master` (tema hijo oficial de **Hello Elementor**). Mantén siempre `Template: hello-elementor` en `style.css` y conserva el encolado estándar de `hello-elementor-theme-style`.
